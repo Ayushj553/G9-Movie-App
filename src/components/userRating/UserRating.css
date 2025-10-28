@@ -1,0 +1,20 @@
+.userRating {
+    margin: 1rem 0;
+    color: white;
+}
+
+.userRating .stars {
+    display: flex;
+    gap: 0.5rem;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.userRating .star {
+    color: rgb(251, 239, 239);
+    transition: color 0.2s;
+}
+
+.userRating .star.filled {
+    color: gold;
+}

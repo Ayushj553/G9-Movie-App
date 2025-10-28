@@ -1,14 +1,65 @@
-.movie__list {
-    padding: 0 3rem 3rem 3rem;
+.movie__recommendations {
+    width: 85%;
+    margin-top: 3rem;
+    color: white;
 }
 
-.list__title {
-font-size: 1.75rem;
-margin:  2.5rem;
-}
-
-.list__cards {
+.recommendations__header {
     display: flex;
-    flex-wrap: wrap ;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.recommendations__buttons button {
+    background-color: rgba(0,0,0,0.5);
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
     justify-content: center;
+    transition: 0.3s;
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
+}
+
+.recommendations__buttons button:hover {
+    background-color: rgba(255,255,255,0.3);
+}
+
+.recommendations__list {
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    gap: 1rem; /* Equal gap between cards */
+    padding-bottom: 1rem;
+}
+
+.recommendation__card {
+    min-width: 180px; /* All cards same width */
+    flex: 0 0 auto;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.recommendation__card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.recommendation__card:hover {
+    transform: scale(1.05);
+}
+
+.recommendation__title {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 600;
 }

@@ -1,0 +1,35 @@
+.movie__list {
+    padding: 2rem 3rem 4rem 3rem;
+    background-color: #121212; /* dark background for contrast */
+    border-radius: 15px;
+    margin: 2rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.list__title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #f5c518; /* matching G9_Movies theme */
+    text-align: center;
+    text-shadow: 0px 2px 4px rgba(0,0,0,0.7);
+}
+
+.list__cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem; /* space between cards */
+}
+
+/* Optional: make each card have smooth hover effect */
+.cards {
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.cards:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 15px 25px rgba(0,0,0,0.5);
+}

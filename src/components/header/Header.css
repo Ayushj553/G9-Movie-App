@@ -1,34 +1,60 @@
 .header {
-    margin: 0 2.5rem;
-    padding: .5rem 0;
-    align-items: center;
     display: flex;
-    justify-content:space-between;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 2rem;
+    background-color: #f5c518;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
-.headerLeft, .headerRight {
+.headerLeft {
     display: flex;
     align-items: center;
-
+    gap: 2rem;
 }
 
-a > span{
-    margin: 0 30px;
-    font-size: 1.3rem;
-    cursor: pointer;
-    color: white;
-}
-
-a > span:hover {
-    color: red;
-}
-
-.header__icon {
-    width: 80px;
-    cursor: pointer;
-}
-
-.user__avatar {
+.logo {
     font-size: 2rem;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
 }
 
+.navLink {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: black;
+    text-decoration: none;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.navLink::after {
+    content: "";
+    display: block;
+    width: 0;
+    height: 2px;
+    background: rgb(196, 175, 175);
+    transition: width 0.3s;
+    margin-top: 2px;
+}
+
+.navLink:hover {
+    color: #fff;
+}
+
+.navLink:hover::after {
+    width: 100%;
+}
+
+.navLink.active {
+    color: rgb(50, 57, 70);
+}
+
+.navLink.active::after {
+    width: 100%;
+    background: black;
+}

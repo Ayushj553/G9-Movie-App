@@ -1,0 +1,87 @@
+.recommendations {
+  margin-top: 2rem;
+  position: relative;
+  color: white;
+}
+
+.recommendations__heading {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.recommendations__container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.recommendations__list {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 1rem;
+  padding: 1rem 0;
+  scrollbar-width: none; /* Firefox */
+}
+
+.recommendations__list::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+.recommendation__card {
+  min-width: 150px;
+  max-width: 150px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s;
+  background-color: #111;
+}
+
+.recommendation__card img {
+  width: 100%;
+  height: 225px;
+  object-fit: cover;
+}
+
+.recommendation__card:hover {
+  transform: scale(1.05);
+}
+
+.recommendation__title {
+  text-align: center;
+  font-size: 0.9rem;
+  padding: 0.5rem;
+}
+
+.scrollButton {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0,0,0,0.6);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  width: 40px;
+  height: 60px;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s;
+}
+
+.scrollButton:hover {
+  background-color: rgba(255,255,255,0.2);
+}
+
+.scrollButton.left {
+  left: 0;
+}
+
+.scrollButton.right {
+  right: 0;
+}
